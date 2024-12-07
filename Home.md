@@ -12,7 +12,7 @@
 - [05. (using libraries, gsap)](https://github.com/Anna-Kyra/three.js-lessons/commit/718d1dc108e70dce33c1ae8044b20fbf0cddcd09)
 </details>
 
-### 06. Camera
+### [06. Camera](https://github.com/Anna-Kyra/three.js-lessons/wiki/06.-Camera)
 <details>
 <summary>Commits: </summary>
 
