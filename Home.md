@@ -1,1 +1,1 @@
-Welcome to the three.js-lessons wiki!
+Heb in de commits elk hoofdstuk en 
