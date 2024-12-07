@@ -1,5 +1,7 @@
 ## Menu
-> Bij elk deel van het hoofdstuk heb ik een commit gemaakt met uitleg van de stof
+> Bij elk hoofdstuk van de les heb ik een commit gemaakt met uitleg van de stof
+
+> Deze uitleg is ook in de lessen van de wiki geschreven
 ### 05. Animations
 <details>
 <summary>Commits: </summary>
