@@ -60,7 +60,7 @@
 
 </details>
 
-## 10. Textures
+## [10. Textures](https://github.com/Anna-Kyra/three.js-lessons/wiki/10.-Textures)
 <details>
 <summary>Commits: </summary>
 * [10. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/a6585d4269778b5902784ca05e6233c486b27fbb)
