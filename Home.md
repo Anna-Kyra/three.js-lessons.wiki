@@ -25,7 +25,7 @@
 - [06. (orbit controls)](https://github.com/Anna-Kyra/three.js-lessons/commit/0866d58b73f615c368fa03bf836a08889b0e9bb0)
 </details>
 
-### 07. Fullscreen and resizing
+### [07. Fullscreen and resizing](https://github.com/Anna-Kyra/three.js-lessons/wiki/07.-Fullscreen-and-resizing)
 <details>
 <summary>Commits: </summary>
 
@@ -37,7 +37,7 @@
 
 </details>
 
-### 08. Geometries
+### [08. Geometries](https://github.com/Anna-Kyra/three.js-lessons/wiki/08.-Geometries)
 <details>
 <summary>Commits: </summary>
 
@@ -47,7 +47,7 @@
 
 </details>
 
-### 09. Debug UI
+### [09. Debug UI](https://github.com/Anna-Kyra/three.js-lessons/wiki/09.-Debug-UI)
 <details>
 <summary>Commits: </summary>
 
