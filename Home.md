@@ -1,7 +1,9 @@
-## Menu
+# Menu
 > Bij elk hoofdstuk van de les heb ik een commit gemaakt met uitleg van de stof
 
 > Deze uitleg is ook in de lessen van de wiki geschreven
+
+## Basics
 ### [05. Animations](https://github.com/Anna-Kyra/three.js-lessons/wiki/0.5-Animation)
 <details>
 <summary>Commits: </summary>
