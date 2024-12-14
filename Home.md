@@ -65,7 +65,7 @@
 <summary>Commits: </summary>
 
 * [10. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/a6585d4269778b5902784ca05e6233c486b27fbb)
-- [10. (How to load textures)01](https://github.com/Anna-Kyra/three.js-lessons/commit/8bc84c1200ac081b1e50bb1258bba623a86102e9)
+* [10. (How to load textures)01](https://github.com/Anna-Kyra/three.js-lessons/commit/8bc84c1200ac081b1e50bb1258bba623a86102e9)
 * [10. (how to load texture)02](https://github.com/Anna-Kyra/three.js-lessons/commit/e3ee85d615fc043640429d20397c73f51b9d6ed8)
 * [10. (uv unwrapping)](https://github.com/Anna-Kyra/three.js-lessons/commit/aa7eb8f0c174558c45564bcd9524ee8b910e484d)
 * [10. (Transforming the texture)](https://github.com/Anna-Kyra/three.js-lessons/commit/601906e776ecdf81fa8bb0b9e7576d69272c3d06)
