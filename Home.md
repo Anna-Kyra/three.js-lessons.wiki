@@ -63,6 +63,7 @@
 ## [10. Textures](https://github.com/Anna-Kyra/three.js-lessons/wiki/10.-Textures)
 <details>
 <summary>Commits: </summary>
+
 * [10. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/a6585d4269778b5902784ca05e6233c486b27fbb)
 - [10. (How to load textures)01](https://github.com/Anna-Kyra/three.js-lessons/commit/8bc84c1200ac081b1e50bb1258bba623a86102e9)
 * [10. (how to load texture)02](https://github.com/Anna-Kyra/three.js-lessons/commit/e3ee85d615fc043640429d20397c73f51b9d6ed8)
@@ -76,6 +77,7 @@
 ## [11. Materials](https://github.com/Anna-Kyra/three.js-lessons/wiki/11.-materials)
 <details>
 <summary>Commits: </summary>
+
 * [11. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/f4aea259156fcf41694b4e05f3bd411aa7ce5f50)
 * [11. (prepare our scene) 01 / zelf uitzoeken](https://github.com/Anna-Kyra/three.js-lessons/commit/4b65cda26fe334a4f8182f783f77c99944cfee69)
 * [11. (Prepare our scene) 02](https://github.com/Anna-Kyra/three.js-lessons/commit/8c73b8e96fb6b4046e985d12338e194380a33977)
