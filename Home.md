@@ -64,4 +64,30 @@
 <details>
 <summary>Commits: </summary>
 * [10. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/a6585d4269778b5902784ca05e6233c486b27fbb)
+- [10. (How to load textures)01](https://github.com/Anna-Kyra/three.js-lessons/commit/8bc84c1200ac081b1e50bb1258bba623a86102e9)
+* [10. (how to load texture)02](https://github.com/Anna-Kyra/three.js-lessons/commit/e3ee85d615fc043640429d20397c73f51b9d6ed8)
+* [10. (uv unwrapping)](https://github.com/Anna-Kyra/three.js-lessons/commit/aa7eb8f0c174558c45564bcd9524ee8b910e484d)
+* [10. (Transforming the texture)](https://github.com/Anna-Kyra/three.js-lessons/commit/601906e776ecdf81fa8bb0b9e7576d69272c3d06)
+* [10. (filtering and mipmapping)01](https://github.com/Anna-Kyra/three.js-lessons/commit/1fd967eaae665abdc3f6f22e259edd0f53b07def)
+* [10. (filtering and mipmapping)](https://github.com/Anna-Kyra/three.js-lessons/commit/45ed9bb20ee3b9ee513f3c327fdc8a8937647c63)
+
+</details>
+
+## [11. Materials](https://github.com/Anna-Kyra/three.js-lessons/wiki/11.-materials)
+<details>
+<summary>Commits: </summary>
+* [11. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/f4aea259156fcf41694b4e05f3bd411aa7ce5f50)
+* [11. (prepare our scene) 01 / zelf uitzoeken](https://github.com/Anna-Kyra/three.js-lessons/commit/4b65cda26fe334a4f8182f783f77c99944cfee69)
+* [11. (Prepare our scene) 02](https://github.com/Anna-Kyra/three.js-lessons/commit/8c73b8e96fb6b4046e985d12338e194380a33977)
+* [11. (MeshBasicMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/00f0071e943ad0a1db8f7309a4b8add7fa8fdd24)
+* [11. (MeshNormalMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/7ec03a4ca0d7dc3e23a7725a45f24d97563b23a9)
+* [11. (MeshMatcapMaterail)](https://github.com/Anna-Kyra/three.js-lessons/commit/8e347216acb593085a218d569752725d6320f374)
+* [11. (MeshDeptMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/96622eced65d4d9f79b66ccd3998e6f530d17f68)
+* [11. (MeshLambertMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/04b36f3c7b7213274784dd3301b523d96492cb63)
+* [11. (MeshPhongMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/c658f40ee6234f16e8ed639aa847c846422542c1)
+* [11. (MeshToonMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/c26fbab8c31fc17ef6b621fa2e0728485e152753)
+* [11. (MeshStandardMaterial)01](https://github.com/Anna-Kyra/three.js-lessons/commit/4005ebe0d76aaeefef2468a85934c074538ef6e0)
+* [11. (MeshStandardMaterial)02](https://github.com/Anna-Kyra/three.js-lessons/commit/d247a28dbec21a2917d6f4144446bab55ce741dc)
+* [11. (MeshPhysicalMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/64465118389070c5707eb6f4906f6ba5277acc50)
+
 </details>
