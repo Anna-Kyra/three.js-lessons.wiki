@@ -105,7 +105,7 @@
 
 </details>
 
-# Classic techniques
+## Classic techniques
 ### [14. Lights](https://github.com/Anna-Kyra/three.js-lessons/wiki/14.-Light)
 <details>
 <summary>Commits: </summary>
