@@ -100,7 +100,8 @@
 
 </details>
 
-### [13. Go live](https://github.com/Anna-Kyra/three.js-lessons/wiki/13.-Go-live)<details>
+### [13. Go live](https://github.com/Anna-Kyra/three.js-lessons/wiki/13.-Go-live)
+<details>
 <summary>Commits: </summary>
 
 </details>
