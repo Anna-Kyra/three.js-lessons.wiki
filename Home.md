@@ -94,21 +94,21 @@
 
 </details>
 
-### 12.
+### [12. 3D text](https://github.com/Anna-Kyra/three.js-lessons/wiki/12.-3D-text)
 <details>
 <summary>Commits: </summary>
 
 </details>
 
-### 13.
-<details>
+### [13. Go live](https://github.com/Anna-Kyra/three.js-lessons/wiki/13.-Go-live)<details>
 <summary>Commits: </summary>
 
 </details>
 
 # Classic techniques
-### 14.
+### [14. Lights](https://github.com/Anna-Kyra/three.js-lessons/wiki/14.-Light)
 <details>
 <summary>Commits: </summary>
 
 </details>
+
