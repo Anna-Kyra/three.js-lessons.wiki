@@ -60,7 +60,7 @@
 
 </details>
 
-## [10. Textures](https://github.com/Anna-Kyra/three.js-lessons/wiki/10.-Textures)
+### [10. Textures](https://github.com/Anna-Kyra/three.js-lessons/wiki/10.-Textures)
 <details>
 <summary>Commits: </summary>
 
@@ -74,7 +74,7 @@
 
 </details>
 
-## [11. Materials](https://github.com/Anna-Kyra/three.js-lessons/wiki/11.-materials)
+### [11. Materials](https://github.com/Anna-Kyra/three.js-lessons/wiki/11.-materials)
 <details>
 <summary>Commits: </summary>
 
@@ -91,5 +91,24 @@
 * [11. (MeshStandardMaterial)01](https://github.com/Anna-Kyra/three.js-lessons/commit/4005ebe0d76aaeefef2468a85934c074538ef6e0)
 * [11. (MeshStandardMaterial)02](https://github.com/Anna-Kyra/three.js-lessons/commit/d247a28dbec21a2917d6f4144446bab55ce741dc)
 * [11. (MeshPhysicalMaterial)](https://github.com/Anna-Kyra/three.js-lessons/commit/64465118389070c5707eb6f4906f6ba5277acc50)
+
+</details>
+
+### 12.
+<details>
+<summary>Commits: </summary>
+
+</details>
+
+### 13.
+<details>
+<summary>Commits: </summary>
+
+</details>
+
+# Classic techniques
+### 14.
+<details>
+<summary>Commits: </summary>
 
 </details>
