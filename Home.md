@@ -136,7 +136,7 @@
 
 </details>
 
-### 15. Shadows
+### [15. Shadows](https://github.com/Anna-Kyra/three.js-lessons/wiki/15.-Shadows)
 <details>
 <summary>Commits: </summary>
 * [15. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/7793d855aea533874196a61b68654a7b53abd299)
@@ -149,7 +149,7 @@
 
 </details>
 
-### 16. Haunted House
+### [16. Haunted House](https://github.com/Anna-Kyra/three.js-lessons/wiki/16.-Haunted-House)
 <details>
 <summary>Commits: </summary>
 * [16. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/75b520640f10fb0098e92effd7381de870aaafac)
