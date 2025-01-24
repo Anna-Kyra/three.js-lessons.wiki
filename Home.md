@@ -98,6 +98,15 @@
 <details>
 <summary>Commits: </summary>
 
+[12. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/da5d790eedab3e26efb7e88a8744c8db0dd4a429)
+[12. (How to get typeface font)](https://github.com/Anna-Kyra/three.js-lessons/commit/548651d2b614774a1547c49bb6a013591161896b)
+[12. (Load the font)](https://github.com/Anna-Kyra/three.js-lessons/commit/bb5aaa934794fe9377dc978f05bfdf2b331941fc)
+[21. (Create the geometry)](https://github.com/Anna-Kyra/three.js-lessons/commit/aa3c4fae23e1463dceba70369e7f7227b8c073b7)
+[12. (Center the text)01](https://github.com/Anna-Kyra/three.js-lessons/commit/a1f6c507f37c582b9c62f3bea8129722ff789020)
+[12. (Center the text)02](https://github.com/Anna-Kyra/three.js-lessons/commit/7fde58f1698d6ee1a06cb7c5b04ada10373bd125)
+[12. (Add objects)](https://github.com/Anna-Kyra/three.js-lessons/commit/28082e5e4ebbb3b69860aa6c8c2e0e41c3d1a53f)
+[12. (Optimize)](https://github.com/Anna-Kyra/three.js-lessons/commit/2bbbaa22e9c2f6529cdf192901cb7e1eb84378bf)
+
 </details>
 
 ### [13. Go live](https://github.com/Anna-Kyra/three.js-lessons/wiki/13.-Go-live)
