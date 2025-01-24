@@ -98,20 +98,25 @@
 <details>
 <summary>Commits: </summary>
 
-[12. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/da5d790eedab3e26efb7e88a8744c8db0dd4a429)
-[12. (How to get typeface font)](https://github.com/Anna-Kyra/three.js-lessons/commit/548651d2b614774a1547c49bb6a013591161896b)
-[12. (Load the font)](https://github.com/Anna-Kyra/three.js-lessons/commit/bb5aaa934794fe9377dc978f05bfdf2b331941fc)
-[21. (Create the geometry)](https://github.com/Anna-Kyra/three.js-lessons/commit/aa3c4fae23e1463dceba70369e7f7227b8c073b7)
-[12. (Center the text)01](https://github.com/Anna-Kyra/three.js-lessons/commit/a1f6c507f37c582b9c62f3bea8129722ff789020)
-[12. (Center the text)02](https://github.com/Anna-Kyra/three.js-lessons/commit/7fde58f1698d6ee1a06cb7c5b04ada10373bd125)
-[12. (Add objects)](https://github.com/Anna-Kyra/three.js-lessons/commit/28082e5e4ebbb3b69860aa6c8c2e0e41c3d1a53f)
-[12. (Optimize)](https://github.com/Anna-Kyra/three.js-lessons/commit/2bbbaa22e9c2f6529cdf192901cb7e1eb84378bf)
+* [12. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/da5d790eedab3e26efb7e88a8744c8db0dd4a429)
+* [12. (How to get typeface font)](https://github.com/Anna-Kyra/three.js-lessons/commit/548651d2b614774a1547c49bb6a013591161896b)
+* [12. (Load the font)](https://github.com/Anna-Kyra/three.js-lessons/commit/bb5aaa934794fe9377dc978f05bfdf2b331941fc)
+* [21. (Create the geometry)](https://github.com/Anna-Kyra/three.js-lessons/commit/aa3c4fae23e1463dceba70369e7f7227b8c073b7)
+* [12. (Center the text)01](https://github.com/Anna-Kyra/three.js-lessons/commit/a1f6c507f37c582b9c62f3bea8129722ff789020)
+* [12. (Center the text)02](https://github.com/Anna-Kyra/three.js-lessons/commit/7fde58f1698d6ee1a06cb7c5b04ada10373bd125)
+* [12. (Add objects)](https://github.com/Anna-Kyra/three.js-lessons/commit/28082e5e4ebbb3b69860aa6c8c2e0e41c3d1a53f)
+* [12. (Optimize)](https://github.com/Anna-Kyra/three.js-lessons/commit/2bbbaa22e9c2f6529cdf192901cb7e1eb84378bf)
+* [12. (Go further)](https://github.com/Anna-Kyra/three.js-lessons/commit/e142cd1d80f927a0aea952e25fc9579a2a157819)
 
 </details>
 
 ### [13. Go live](https://github.com/Anna-Kyra/three.js-lessons/wiki/13.-Go-live)
 <details>
 <summary>Commits: </summary>
+* [13. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/811a7be877e1653c4fac8f1e60dce59e7715059d)
+* [13. (vercel)](https://github.com/Anna-Kyra/three.js-lessons/commit/85ffc38fbf403ac587fdd04d0c75fed609c58b97)
+* [13.(Meer zelf spelen)](https://github.com/Anna-Kyra/three.js-lessons/commit/4e1919e55702095ac39dfa97929f3bea08d57962)
+* [13. (ander kleur sphere's)](https://github.com/Anna-Kyra/three.js-lessons/commit/b34936a67a68187021ae27872d1b86343633fcde)
 
 </details>
 
@@ -120,5 +125,47 @@
 <details>
 <summary>Commits: </summary>
 
+* [14.. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/0d1ce436b644a55e4fde1490ac6b3c205ac1d216)
+* [14. (Ambient light)](https://github.com/Anna-Kyra/three.js-lessons/commit/2415d936b9f2db09b9b3d9b6cc792b1a715fae2d)
+* [14. (Directional Light)](https://github.com/Anna-Kyra/three.js-lessons/commit/e68a7f3cd74f3a2264a87f2cb192243adc90d625)
+* [14. (HemisphereLight)](https://github.com/Anna-Kyra/three.js-lessons/commit/6983e1964a16a658d3a78e1b1bcb55afa45c2966)
+* [14. (PointLight)](https://github.com/Anna-Kyra/three.js-lessons/commit/078e635cea60f26a42014530f9b70d61e45a0f1a)
+* [14. (RectAreaLight)](https://github.com/Anna-Kyra/three.js-lessons/commit/63e9a6fdb13e5031a5c3ae286b5bf548d346d13f)
+* [14. (SpotLight)](https://github.com/Anna-Kyra/three.js-lessons/commit/85cfb3d9ce85c8108575bb8bc380b0fd09d5f34e)
+* [14. (Helpers)](https://github.com/Anna-Kyra/three.js-lessons/commit/a57b3d93bdc3a6febaab7ee4a25852a1ed0557de)
+
 </details>
 
+### 15. Shadows
+<details>
+<summary>Commits: </summary>
+* [15. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/7793d855aea533874196a61b68654a7b53abd299)
+* [15. (How to activate shadows)](https://github.com/Anna-Kyra/three.js-lessons/commit/bab09ee9d37218d7dca2d8a2f4d0f436fe08d099)
+* [15. (Shadow map optimisations)](https://github.com/Anna-Kyra/three.js-lessons/commit/b4a2c78d40656bc52f6a6db2bb971ca32abd2e2c)
+* [15. (Spotlight)](https://github.com/Anna-Kyra/three.js-lessons/commit/ca4bd2fa73a2f5d7e76d9695a36f9986b24c13bb)
+* [15. (Point light)](https://github.com/Anna-Kyra/three.js-lessons/commit/572f46acc533459978be7f2461989339066c23b9)
+* [15. (Baking shadows)](https://github.com/Anna-Kyra/three.js-lessons/commit/53bf446d9f36b5f970472b11aa6bc24951321ae9)
+* [15. (Baking shadows alternative)](https://github.com/Anna-Kyra/three.js-lessons/commit/24b4aebea7b6cad406f4aabf555c8aa01f09d141)
+
+</details>
+
+### 16. Haunted House
+<details>
+<summary>Commits: </summary>
+* [16. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/75b520640f10fb0098e92effd7381de870aaafac)
+* [16. (Floor)](https://github.com/Anna-Kyra/three.js-lessons/commit/1e0dbb37a8d6dc4876354888e88fab2bd91f7f28)
+* [16. (House)](https://github.com/Anna-Kyra/three.js-lessons/commit/b7beaddb2bab1faea2f6534139bdcaeef998cc17)
+* [16. (Graves)](https://github.com/Anna-Kyra/three.js-lessons/commit/0d7a1339f033670aabdf844aa78cbf0ff74746ad)
+* [16. (Texturing) floors](https://github.com/Anna-Kyra/three.js-lessons/commit/91b78f904a0a2ba08fa0259e5e6a0d7592378804)
+* [16. (Texturing) Walls/Roof](https://github.com/Anna-Kyra/three.js-lessons/commit/92c9dad562a93600c8621c351e2124d6fb2e1225)
+* [16. (texturing) Bush](https://github.com/Anna-Kyra/three.js-lessons/commit/f3beac0993ed12c13803dbfbb93c6ef874c6ec92)
+* [16. (texturing) Graves](https://github.com/Anna-Kyra/three.js-lessons/commit/87f93a19197fb296b7bb6673b3c52dc38b6dec2b)
+* [16. (Texturing) Door](https://github.com/Anna-Kyra/three.js-lessons/commit/54626c51cd18136abcf93f7ec6182f3cb10d423a)
+* [16. (Light)](https://github.com/Anna-Kyra/three.js-lessons/commit/daa989be859986900f6b639f091d4048b5b47f25)
+* [16. (Ghosts)](https://github.com/Anna-Kyra/three.js-lessons/commit/1d6f102a861675abd0de2065f73e07b70e5735d1)
+* [16. (Shadows)](https://github.com/Anna-Kyra/three.js-lessons/commit/0c1447c4852cfdbec7dcb3d912b929b0c3d9540f)
+* [16. (Sky)](https://github.com/Anna-Kyra/three.js-lessons/commit/78b629d9ac09f671d698230711ea5c32f512a2d2)
+* [16. (Fog)](https://github.com/Anna-Kyra/three.js-lessons/commit/5c8e04dfe3089aebc339c387ac861e2584ed34f1)
+* [16. (Texture optimisation)](https://github.com/Anna-Kyra/three.js-lessons/commit/ca97e8b3c11af562726ca239a0d0d1c70235ac78)
+
+</details>
