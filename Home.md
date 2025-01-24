@@ -115,6 +115,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 ### [13. Go live](https://github.com/Anna-Kyra/three.js-lessons/wiki/13.-Go-live)
 <details>
 <summary>Commits: </summary>
+
 * [13. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/811a7be877e1653c4fac8f1e60dce59e7715059d)
 * [13. (vercel)](https://github.com/Anna-Kyra/three.js-lessons/commit/85ffc38fbf403ac587fdd04d0c75fed609c58b97)
 * [13.(Meer zelf spelen)](https://github.com/Anna-Kyra/three.js-lessons/commit/4e1919e55702095ac39dfa97929f3bea08d57962)
