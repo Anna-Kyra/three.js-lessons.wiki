@@ -3,6 +3,8 @@
 
 > Deze uitleg is ook in de lessen van de wiki geschreven
 
+Filter: Basics » | Classic techniques »
+
 ## Basics
 ### [05. Animations](https://github.com/Anna-Kyra/three.js-lessons/wiki/0.5-Animation)
 <details>
