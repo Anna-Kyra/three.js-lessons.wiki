@@ -121,6 +121,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 * [13. (ander kleur sphere's)](https://github.com/Anna-Kyra/three.js-lessons/commit/b34936a67a68187021ae27872d1b86343633fcde)
 
 </details>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Classic techniques
 ### [14. Lights](https://github.com/Anna-Kyra/three.js-lessons/wiki/14.-Light)
@@ -171,3 +172,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 * [16. (Texture optimisation)](https://github.com/Anna-Kyra/three.js-lessons/commit/ca97e8b3c11af562726ca239a0d0d1c70235ac78)
 
 </details>
+
+
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
