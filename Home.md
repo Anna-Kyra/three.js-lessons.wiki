@@ -142,6 +142,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 ### [15. Shadows](https://github.com/Anna-Kyra/three.js-lessons/wiki/15.-Shadows)
 <details>
 <summary>Commits: </summary>
+
 * [15. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/7793d855aea533874196a61b68654a7b53abd299)
 * [15. (How to activate shadows)](https://github.com/Anna-Kyra/three.js-lessons/commit/bab09ee9d37218d7dca2d8a2f4d0f436fe08d099)
 * [15. (Shadow map optimisations)](https://github.com/Anna-Kyra/three.js-lessons/commit/b4a2c78d40656bc52f6a6db2bb971ca32abd2e2c)
@@ -155,6 +156,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 ### [16. Haunted House](https://github.com/Anna-Kyra/three.js-lessons/wiki/16.-Haunted-House)
 <details>
 <summary>Commits: </summary>
+
 * [16. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/75b520640f10fb0098e92effd7381de870aaafac)
 * [16. (Floor)](https://github.com/Anna-Kyra/three.js-lessons/commit/1e0dbb37a8d6dc4876354888e88fab2bd91f7f28)
 * [16. (House)](https://github.com/Anna-Kyra/three.js-lessons/commit/b7beaddb2bab1faea2f6534139bdcaeef998cc17)
