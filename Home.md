@@ -3,7 +3,7 @@
 
 > Deze uitleg is ook in de lessen van de wiki geschreven
 
-Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) | [Classic techniques »](https://github.com/Anna-Kyra/three.js-lessons/wiki/Home/_edit#classic-techniques)
+Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) | [Classic techniques »](https://github.com/Anna-Kyra/three.js-lessons/wiki#classic-techniques)
 
 ## Basics
 ### [05. Animations](https://github.com/Anna-Kyra/three.js-lessons/wiki/0.5-Animation)
