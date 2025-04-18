@@ -122,7 +122,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 * [13. (ander kleur sphere's)](https://github.com/Anna-Kyra/three.js-lessons/commit/b34936a67a68187021ae27872d1b86343633fcde)
 
 </details>
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right">(<a href="https://github.com/Anna-Kyra/three.js-lessons/wiki#menu">back to top</a>)</p>
 
 ## Classic techniques
 ### [14. Lights](https://github.com/Anna-Kyra/three.js-lessons/wiki/14.-Light)
@@ -212,7 +212,7 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 
 </details>
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right">(<a href="https://github.com/Anna-Kyra/three.js-lessons/wiki#menu">back to top</a>)</p>
 
 ## Advanced techniques
 ### [20. Physics](https://github.com/Anna-Kyra/three.js-lessons/wiki/20.-Physics)
@@ -291,5 +291,5 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 
 </details>
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right">(<a href="https://github.com/Anna-Kyra/three.js-lessons/wiki#menu">back to top</a>)</p>
 
