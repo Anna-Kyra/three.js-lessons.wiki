@@ -180,17 +180,35 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 <details>
 <summary>Commits: </summary>
 
+* [17. (starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/498c9df5595537b4c65b2e31aa18733ae2f94a73)
+* [17. (introduction)](https://github.com/Anna-Kyra/three.js-lessons/commit/eb137c5ae3f488d718bd06769551d557d78f2540)
+* [17. (First particles)](https://github.com/Anna-Kyra/three.js-lessons/commit/8efc2376eeaa929b121a25032dec9976c375b31c)
+* [17. (Custom geometry)](https://github.com/Anna-Kyra/three.js-lessons/commit/0b86d8a70f1501b001c84ba4ece6b6f24a8bc895)
+* [17. (Color, map and alpha map)](https://github.com/Anna-Kyra/three.js-lessons/commit/a1b57d87e261d7162f412b9c07ec9846f0aadc14)
+* [17. (Blending)](https://github.com/Anna-Kyra/three.js-lessons/commit/3229d8e98f05d94ce12b58c70145fe4ebdf7b9f5)
+* [17. (Different colors)](https://github.com/Anna-Kyra/three.js-lessons/commit/a1d69085922a3155d9b651b2c59c1cacac99539f)
+* [17. (Animate)](https://github.com/Anna-Kyra/three.js-lessons/commit/fd230debeaa76f0cdce8d9061cb5978b227b2e78)
+
 </details>
 
 ### [18. Galaxy generator](https://github.com/Anna-Kyra/three.js-lessons/wiki/18.-Galaxy-generator)
 <details>
 <summary>Commits: </summary>
 
+* [18. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/96a930a8ff490a8a5d48e4d1d03f63c7b15ae16e)
+* [18. (Base particles)](https://github.com/Anna-Kyra/three.js-lessons/commit/6fe7fa2ca2e1bcd5ab985c6ffd0027cdc1df7aee)
+* [18. (Tweaks)](https://github.com/Anna-Kyra/three.js-lessons/commit/5eca596e45b687aed19249cefb5745ce0d279993)
+* [18. (Shape)](https://github.com/Anna-Kyra/three.js-lessons/commit/553a248f485e7c9fb55414f8b98aceb305f5eaed)
+* [18. (Randomness)](https://github.com/Anna-Kyra/three.js-lessons/commit/80e353e5d846ddaa9b243c26f8a5b020010b73ea)
+* [18. (Colors)](https://github.com/Anna-Kyra/three.js-lessons/commit/01de9992a136be359dd61ddc58ce845e6d4fb2a3)
+
 </details>
 
 ### [19. Scroll based animation](https://github.com/Anna-Kyra/three.js-lessons/wiki/19.-Scroll-based-animation)
 <details>
 <summary>Commits: </summary>
+
+* [19. (Scroll based animation)](https://github.com/Anna-Kyra/three.js-lessons/commit/a3da852eb015db4cf2a14a69776ae122c61e7e09)
 
 </details>
 
@@ -201,11 +219,30 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 <details>
 <summary>Commits: </summary>
 
+* [20. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/e12f32506556e6291573d9eceda3604a9007add7)
+* [20. (Import Cannon.js)](https://github.com/Anna-Kyra/three.js-lessons/commit/e2c78f1d84e776ca845e2efe05e54f65e50f7273)
+* [20. (Base)](https://github.com/Anna-Kyra/three.js-lessons/commit/8dfb9d281e9df1be61dfdaf83f49c38a1bf8580d)
+* [20. (Contact material)01](https://github.com/Anna-Kyra/three.js-lessons/commit/0d0f352a24ae71e8efced30d48ae9c43a1f15bbf)
+* [20. ( Contact material)02](https://github.com/Anna-Kyra/three.js-lessons/commit/154ec02e22f04792e909dc5950aaea01b9f0fead)
+* [20. (Apply Forces)](https://github.com/Anna-Kyra/three.js-lessons/commit/ff67d6a97c534e6cdf59d4f00b4bf52ac7e8df95)
+* [20. (Handle multiple objects)](https://github.com/Anna-Kyra/three.js-lessons/commit/3fe52a33d17c20700d1fec64dcc81eea7a99c8ac)
+* [20. (Add boxes)](https://github.com/Anna-Kyra/three.js-lessons/commit/74ddf16c335f9dc5de9ab3acddb3ff2c6c312c31)
+* [20. (Performace)](https://github.com/Anna-Kyra/three.js-lessons/commit/25679aaddfa0f2c194a5104ef2a6d717fd82ff0d)
+* [20. (Events)](https://github.com/Anna-Kyra/three.js-lessons/commit/4765d261f91f1dec8136086725f2752c11404127)
+* [20. (Remove things)](https://github.com/Anna-Kyra/three.js-lessons/commit/35cb895347f70311912f766c0e24ada3820811ae)
+* [20. (Go further with Cannon.js, Ammo.js, Physijs)](https://github.com/Anna-Kyra/three.js-lessons/commit/f06bdb537078b55d46fbce1ed41921dfe44db509)
+
 </details>
 
 ### [21. Imported models](https://github.com/Anna-Kyra/three.js-lessons/wiki/21.-Imported-models)
 <details>
 <summary>Commits: </summary>
+
+* [21. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/39340447d996729ce856f5b412286fbdcb08a146)
+* [21. (Load the model in Three.js)](https://github.com/Anna-Kyra/three.js-lessons/commit/11e1e6036f9ae2c0caf3878c88f715e0c2363f15)
+* [21. (Add the loaded model to our scene)](https://github.com/Anna-Kyra/three.js-lessons/commit/3c490329db585bfb94c150e390e780b362a9061a)
+* [21. (Draco compression)](https://github.com/Anna-Kyra/three.js-lessons/commit/2ef163acc78a0867bdade7e633098a81db1d1bbe)
+* [21. (Animations)](https://github.com/Anna-Kyra/three.js-lessons/commit/5573bc028f0b3ffed9da47fd1b027b765e2d0a9e)
 
 </details>
 
@@ -213,11 +250,22 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 <details>
 <summary>Commits: </summary>
 
+* [22. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/46bc727ff656ff9320293c9c1307407ea8e9ffae)
+* [22. (Create the Raycaster)](https://github.com/Anna-Kyra/three.js-lessons/commit/b5554c56641bb3df0b59adaa3d2df3dc491b343d)
+* [22. (Result of an intersection)](https://github.com/Anna-Kyra/three.js-lessons/commit/e076ef139d1e7fe03e3a4429feaf8bea5e8b3bf1)
+* [22. (Test on each frame)](https://github.com/Anna-Kyra/three.js-lessons/commit/5e94fbddc5e781a9acae11c634e8df070087422e)
+* [22. (Use the raycaster with the mouse)](https://github.com/Anna-Kyra/three.js-lessons/commit/a3a6f0e856caa9a0ea3cf718f831a5fc737fc033)
+* [22. (Raycaster with models)](https://github.com/Anna-Kyra/three.js-lessons/commit/9769585fb7a2c67a960f6c0b8446a363ed2c474e)
+
 </details>
 
 ### [23. Custom models with Blender](https://github.com/Anna-Kyra/three.js-lessons/wiki/23.-Custom-models-with-Blender)
 <details>
 <summary>Commits: </summary>
+
+* [23. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/f2821eb8befdb85acf9cfd442880f3bad0540178)
+* [22. (Export/Test in three.js)](https://github.com/Anna-Kyra/three.js-lessons/commit/1bbad360599923556a63e0d31b626f7ecab83ea3)
+* [23. (Go live)](https://github.com/Anna-Kyra/three.js-lessons/commit/91c6cd9c0c99d65e88354e3db54017ebb53f88b9)
 
 </details>
 
@@ -225,11 +273,21 @@ Filter: [Basics »](https://github.com/Anna-Kyra/three.js-lessons/wiki#basics) |
 <details>
 <summary>Commits: </summary>
 
+* [24. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/38cd0d9007adc97abd1d6eea0727e0e414c14577)
+* [24. (Model)](https://github.com/Anna-Kyra/three.js-lessons/commit/5cea197fadeab1a27c9673c591ecd389597052b2)
+
 </details>
 
 ### [25. Realistic render](https://github.com/Anna-Kyra/three.js-lessons/wiki/25.-Realistic-render)
 <details>
 <summary>Commits: </summary>
+
+* [25. (Starterpack)](https://github.com/Anna-Kyra/three.js-lessons/commit/3dfe51940954c40eec8c70c7497d19f703bbb885)
+* [25. (Tone mapping)](https://github.com/Anna-Kyra/three.js-lessons/commit/3572ec443698e42c0143d407c7bf5176bb44c04e)
+* [25. (Antialiasing)](https://github.com/Anna-Kyra/three.js-lessons/commit/e689b19d3b967d72a46c2f5a4b5bee262b016fdc)
+* [25. (Shadows)](https://github.com/Anna-Kyra/three.js-lessons/commit/dc40da92970c6c199ad64cf96c1d2c8a93d3ae69)
+* [25. (Textures and color space)](https://github.com/Anna-Kyra/three.js-lessons/commit/5c1a2f42f7f76b301f41d5451bf3677fdf4557ba)
+* [25. (Hamburger)](https://github.com/Anna-Kyra/three.js-lessons/commit/51137db8a3fef90fed01d80831c7aeb95f68cae6)
 
 </details>
 
